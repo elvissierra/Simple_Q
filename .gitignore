@@ -1,0 +1,24 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Firebase service account key — NEVER commit this
+scripts/serviceAccountKey.json
+
+# google-services.json contains project credentials — keep in .gitignore if public repo
+# app/google-services.json
+
+# Python virtual environment
+sq/
+*.pyc
+__pycache__/
+
+# Node modules
+functions/node_modules/
